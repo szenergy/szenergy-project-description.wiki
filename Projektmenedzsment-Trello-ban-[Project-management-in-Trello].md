@@ -1,5 +1,7 @@
 # Trello táblák
-A szoftverfejlesztési folyamatokban újra előtérbe került a Trello mint egy hatékony __kanban__ eszköz. Az egyes fő feladatok külön-külön táblákba lettek felvéve - olyan siznten, mint Nissan Leaf, Szemission, stb. Cél, hogy egy könnyen áttekinthető folyamat alakuljon ki, amiben a feladatok:
+A szoftverfejlesztési folyamatokban újra előtérbe került a Trello mint egy hatékony __kanban__ eszköz. Az egyes fő feladatok külön-külön táblákba lettek felvéve - olyan siznten, mint Nissan Leaf, Szemission, stb. 
+
+Cél, hogy végeredményben egy könnyen áttekinthető folyamat alakuljon ki, amiben a feladatok:
 - Konkrétak, egy specifikus hiba(csoport)hoz, vagy megvalósítandó funkció(csoport)hoz rendelhető.
 - Kezdettel és véggel rendelkeznek - nem folyamatosan elvégzendő feladat
 - Az egy feladathoz szorosan rendelhető feladatok egy fő feladathoz rendelhetők egy __checklist__-ben, elkerülendő a feladatok halmozása
